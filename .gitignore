@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+.output/
+.nuxt/
+.nitro/
+.cache/
+dist/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# PocketBase data (for local development)
+pb_data/
